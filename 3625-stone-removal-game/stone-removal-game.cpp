@@ -9,7 +9,6 @@ public:
             remove--;
             ali = !ali;
         }
-
         return !ali;
     }
 };
