@@ -1,17 +1,14 @@
 class Solution {
 public:
     bool containsDuplicate(vector<int>& nums) {
-
-        map<int,int> mp;
-
-        for(int n: nums){
-            if(mp[n]>=1)
+        int n = nums.size();
+        sort(nums.begin(), nums.end());
+        for(int i = 0; i < n-1; i++) {
+            if(nums[i] == nums[i+1]){
                 return true;
-            else
-                mp[n]=1;
+                break;
+            }
         }
-
         return false;
-        
     }
 };
